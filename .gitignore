@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 runtime/
 reports/
+local-notes/
+private-backups/
 .env
 .env.*
 !.env.example
